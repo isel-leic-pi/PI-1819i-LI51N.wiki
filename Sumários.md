@@ -1,6 +1,7 @@
 **Aulas**
 * [Aula 01 - Apresentação](#aula-01)
 * [Aula 02 - JS Intro; Scopes;](#aula-02)
+* [Aula 03 - Tipos, Objectos e Funções](#aula-03)
 ---
 
 ## <a name="aula-01">Aula 01 - Apresentação</a>
