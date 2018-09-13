@@ -19,7 +19,7 @@ _11-09-2018_
 * Standard de uma linguagem de script. **ECMA – 262**
 * Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objectivo inicial de uma linguagem de _scripting_ para o browser, até à versão **EcmaScript 6**
 * Análise das características da linguagem de programação Javascript como: **dinâmica**, **untyped**, e **interpretada**.
-
+* Papel da linguagem Javascript como: alto nível (e.g. Java, C\#, etc) e intermédia (e.g. bytecodes, IL).
 * Ambiente de desenvolvimento:
    * Modo `use strict`
    * **ESLint** -- Javascript _linter_
