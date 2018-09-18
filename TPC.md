@@ -6,4 +6,8 @@
 
 ## <a name="tpc-02">TPC 02</a> ##
 
-* Resolver o maior número de exercícios do workshop [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+* Resolver o workshop [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+
+## <a name="tpc-03">TPC 03</a> ##
+
+* Resolver o workshop [Planet Proto](https://github.com/sporto/planetproto)

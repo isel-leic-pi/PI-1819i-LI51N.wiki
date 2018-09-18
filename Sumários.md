@@ -2,6 +2,11 @@
 * [Aula 01 - Apresentação](#aula-01)
 * [Aula 02 - JS Intro; Scopes;](#aula-02)
 * [Aula 03 - Tipos, Objectos e Funções](#aula-03)
+* [Aula 04 - apply(), call(), constructor](#aula-04)
+* [Aula 05 - Laboratório](#aula-05)
+* [Aula 06 - Laboratório](#aula-06)
+* [Aula 07 - Prototype](#aula-07)
+
 ---
 
 ## <a name="aula-01">Aula 01 - Apresentação</a>
@@ -59,3 +64,59 @@ Dinâmica -- Adicionar e remover propriedades em Tempo de Execução:
    * Podem ter propriedades definidas pelo programador (campos ou métodos)
 * **Funções** têm uma capacidade adicional sobre os objectos que é poderem ser **invocadas**.
 
+## <a name="aula-04">Aula 04 - apply(), call(), constructor</a>
+_17-09-2018_
+
+* As funções são declaradas como **literais** que criam um **valor função**. 3 formas:
+  * função com nome e.g. `function foo() {}`
+  * função sem nome e.g. `function () {}` (função anónima)
+  * **arrow function** e.g. `() => {}` (função anónima)
+
+***
+
+* Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+* **Funções anónimas têm a propriedade name igual `""` string vazia**.
+* O **nome da variável que refere uma função** `!=` da propriedade `name` dessa função
+
+***
+
+* Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+* `arguments` é uma colecção com o mesmo comportamento de array mas **sem os seus métodos**.
+* O número de **argumentos**, não tem que coincidir com o número de **parâmetros**
+
+* 4 formas de chamar uma função:
+  * Como uma função -- `this` igual a `undefined`
+  * Como um método -- `this` igual ao `target` e.g. `target.methodName()`
+  * Como construtor -- `this` igual ao objecto criado e.g. `new funcName()`
+  * com `apply()` ou `call()`
+
+***
+
+* **Função Construtora**
+* Chamada realizada com o operador prefixo `new`
+* O operador `new` altera o significado do `this` que refere o objecto criado;
+* O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+
+## <a name="aula-05">Aula 05 - Laboratório</a>
+_21-09-2018_
+
+Esclarecimento de dúvidas dos workshops:
+* [Javascripting](https://github.com/sethvincent/javascripting)
+* [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+* [Planet Proto](https://github.com/sporto/planetproto)
+
+
+## <a name="aula-06">Aula 06 - Laboratório</a>
+_21-09-2018_
+
+Esclarecimento de dúvidas dos workshops:
+* [Javascripting](https://github.com/sethvincent/javascripting)
+* [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+* [Planet Proto](https://github.com/sporto/planetproto)
+
+
+## <a name="aula-07">Aula 07 - Prototype </a>
+_18-09-2018_
+
+* **Função Construtora** --- tem uma **propriedade explícita** `prototype`.
+* Objecto ––– `constructor` –––\> função Construtora (código) ––– `prototype` –––\> objecto Protótipo.
