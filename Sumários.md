@@ -43,6 +43,12 @@ _11-09-2018_
 * **propriedades** são membros de um objecto que armazenam valores.
 * Uma propriedade que armazena uma função é um **método**
 
+**Closure**:
+
+  * Por cada chamada a uma função é criado um novo conjunto de variáveis com o contexto dessa função;
+  * As funções internas têm acesso às variáveis locais (parâmetros, ou não);
+  * Exemplo de captura de parâmetros na definição de métodos de um objecto.
+
 ***
 
 Introspecção sobre objectos em Javascript  (comparação com Reflexão via .Net ou Java):
@@ -116,7 +122,24 @@ Esclarecimento de dúvidas dos workshops:
 
 
 ## <a name="aula-07">Aula 07 - Prototype </a>
-_18-09-2018_
+_24-09-2018_
 
 * **Função Construtora** --- tem uma **propriedade explícita** `prototype`.
 * Objecto ––– `constructor` –––\> função Construtora (código) ––– `prototype` –––\> objecto Protótipo.
+* O protótipo tem a semântica do **padrão de desenho Prototype**
+* O protótipo serve de “_modelo_” à criação de novos objectos
+* Cada objecto tem uma **propriedade implícita** que **refere o seu protótipo**.
+* Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+* `__proto__` -- !!!!**Não standard**!!!!!!
+* `Object.create(prototipo)` -- cria um novo objecto cujo protótipo é o parâmetro recebido
+* `Object.setPrototypeOf()`
+* `Object.getPrototypeOf()`
+* Utilização de `Function::call()` para chamar um construtor "_base_"
+
+***
+
+* _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+   * Primeiro procura no objecto uma propriedade com o nome igual 
+   * Caso não encontre, então procura no `prototype` uma propriedade com esse nome
+* **_prototype chain_**
+* Sobreposição de propriedades e comportamento do **_prototype chain_**
