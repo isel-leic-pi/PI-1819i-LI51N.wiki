@@ -6,6 +6,8 @@
 * [Aula 05 - Laboratório](#aula-05)
 * [Aula 06 - Laboratório](#aula-06)
 * [Aula 07 - Prototype](#aula-07)
+* [Aula 08 - Node.js](#aula-08)
+* [Aula 09 - modelo de chamada assíncrono](#aula-09)
 
 ---
 
@@ -143,3 +145,44 @@ _24-09-2018_
    * Caso não encontre, então procura no `prototype` uma propriedade com esse nome
 * **_prototype chain_**
 * Sobreposição de propriedades e comportamento do **_prototype chain_**
+
+
+
+## <a name="aula-08">Aula 08 - Node.js</a>
+_25-09-2018_
+
+
+* Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+* **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre. 
+* _Felix Geisendörfer_: “everything runs in parallel except your code.”
+* Vários **callbacks** podem responder a um mesmo evento, **mas só um** é executado em cada instante – **sequencialmente**.
+* Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+* Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+* Todas as operações de IO do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
+* As operações de IO usam técnicas **non-blocking**.
+
+***
+
+* `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
+* **módulo** -- biblioteca Javascript que disponibiliza funcionalidades.
+* `fs = require('fs')` -- módulo _file system_
+
+* `process.argv` - _arguments vector_ -- argumentos da linha de comando.
+* **template strings** -- suporte para _expression interpolation_ `=>` `${expression}`
+* **Idiomatic Node.js callback convention** -- `(err, data) => void`:
+  * Sucesso: `err` é `null` ou `undefined`
+  * Falha: `err` tem um objecto `Error`
+  
+## <a name="aula-09">Aula 09 - modelo de chamada assíncrono</a>
+_25-09-2018_  
+  
+* Distinção entre modelo de chamada **síncrono** versus **assíncrono**. Exemplos.
+* Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
+* Exemplo de utilização de IO síncrono versus assíncrono em Java.
+
+***
+
+Node.js 8 the right way (2nd Edition): 
+* Capítulo 1 - How Node.js Applications Work
+* Capítulo 2 - Programming for the Node.js Event Loop
+* Capítulo 2 - Reading and Writing Files Asynchronously
