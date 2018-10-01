@@ -16,3 +16,8 @@
 ## <a name="tpc-04">TPC 04</a> ##
 
 * Resolver o workshop [Learn you node](https://github.com/workshopper/learnyounode)
+
+## <a name="tpc-05">TPC 05</a> ##
+
+Alterar o programa `app10-tcp-server` para aceitar da linha de comando vários nomes de ficheiros.
+A aplicação escuta alterações sobre todos os ficheiros e notifica todos os clientes.
