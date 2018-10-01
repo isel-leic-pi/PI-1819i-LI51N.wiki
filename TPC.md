@@ -11,3 +11,8 @@
 ## <a name="tpc-03">TPC 03</a> ##
 
 * Resolver o workshop [Planet Proto](https://github.com/sporto/planetproto)
+
+
+## <a name="tpc-04">TPC 04</a> ##
+
+* Resolver o workshop [Learn you node](https://github.com/workshopper/learnyounode)
