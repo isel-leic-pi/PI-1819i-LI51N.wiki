@@ -8,6 +8,7 @@
 * [Aula 07 - Prototype](#aula-07)
 * [Aula 08 - Node.js](#aula-08)
 * [Aula 09 - modelo de chamada assíncrono](#aula-09)
+* [Aula 10 - Networking](#aula-10)
 
 ---
 
@@ -186,3 +187,35 @@ Node.js 8 the right way (2nd Edition):
 * Capítulo 1 - How Node.js Applications Work
 * Capítulo 2 - Programming for the Node.js Event Loop
 * Capítulo 2 - Reading and Writing Files Asynchronously
+
+[github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
+
+## <a name="aula-10">Aula 10 - Networking</a>
+_1-10-2018_  
+
+* Serviços de Rede: 1) **ligam** _endpoints_ e 2) **transmitem** dados entre os endpoints.
+* Serviços Socket TCP:
+  * servidor - cliente
+  * servidor - _bind_ num porto com número.
+  * clientes - _connect_ ao porto do servidor.
+  
+* _Networking_, modulo `require(‘net’)`
+* `server = require(‘net’).createServer(socket => void )`
+* `server.listen(port)` -- vincula o port especificado
+* `Socket` é do tipo `EventEmitter` e permite escutar nos eventos. e.g. `socket.on('close', () => void)`
+* Ex: servidor envia ao cliente notificações de:
+   * início de escuta sobre o ficheiro
+   * alterações sobre o ficheiro
+* Implementação do servidor e teste a partir de uma consola com **telnet**
+* Implementação de um protocolo baseado em JSON
+* `JSON.stringfy` e `JSON.parse`
+
+* Definição dos handlers dos eventos do servidor: `onSocketSubscription`, `onFileChanged` e `onSocketDisconnection`.
+* Captura de contexto nos handlers `onFileChanged` e `onSocketDisconnection`. **Closure**.
+* Utilização de `bind()`.
+
+
+***
+
+Node.js 8 the right way (2nd Edition): 
+* Capítulo 3 - Listening for Socket Connections
