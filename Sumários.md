@@ -225,7 +225,7 @@ _2-10-2018_
 * Resolução do TPC05: suporte para observar alterações de mais que um ficheiro.
 
 ***
-
+Implementação do `tcp-client`:
 * `client = require('net').connect(port) `
 * `client.on('error',  err => console.log('ERROR: ' + err.message))`
 * `client.on('data', data => { ... }`
