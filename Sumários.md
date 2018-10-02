@@ -6,9 +6,9 @@
 * [Aula 05 - Laboratório](#aula-05)
 * [Aula 06 - Laboratório](#aula-06)
 * [Aula 07 - Prototype](#aula-07)
-* [Aula 08 - Node.js](#aula-08)
-* [Aula 09 - modelo de chamada assíncrono](#aula-09)
-* [Aula 10 - Networking](#aula-10)
+* [Aula 08 - Node.js - Cap 1](#aula-08)
+* [Aula 09 - modelo de chamada assíncrono - Cap 2](#aula-09)
+* [Aula 10 - Networking - Cap 3](#aula-10)
 
 ---
 
@@ -214,8 +214,37 @@ _1-10-2018_
 * Captura de contexto nos handlers `onFileChanged` e `onSocketDisconnection`. **Closure**.
 * Utilização de `bind()`.
 
-
 ***
 
 Node.js 8 the right way (2nd Edition): 
 * Capítulo 3 - Listening for Socket Connections
+
+## <a name="aula-11">Aula 11 - Networking</a>
+_2-10-2018_  
+
+* Resolução do TPC05: suporte para observar alterações de mais que um ficheiro.
+
+***
+
+* `client = require('net').connect(port) `
+* `client.on('error',  err => console.log('ERROR: ' + err.message))`
+* `client.on('data', data => { ... }`
+
+***
+
+* Limites dos **Eventos** `!=` Limites das **Mensagens**
+* Exemplo de erros: 
+  1. Evento `data` com 2 mensagens JSON
+  2. Mensagem JSON dividida em 2 ocorrências do Evento `data`.
+* Reestruturação do Cliente `tcp-client`: 
+  1. _Buffering incoming data_ (objecto `StreamJsonParser`)
+  2. _Handle each message_
+* `tcp-client` `<---- msg ---` `:StreamJsonParser` `<--- data ---` `:Socket`
+* Especificação do módulo `stream-json-parser` que extende `EventEmitter`
+* `EventEmitter` - canal de eventos e gestão de _listeners_ desses eventos.
+* `EventEmitter` método `emit(eventName[, ...args])`
+* `Socket` `----|>` `Stream` `----|>` `EventEmitter`
+
+## <a name="aula-12">Aula 12 - Networking</a>
+_2-10-2018_  
+
