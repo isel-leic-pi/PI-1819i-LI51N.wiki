@@ -8,8 +8,9 @@
 * [Aula 07 - Prototype](#aula-07)
 * [Aula 08 - Node.js - Cap 1](#aula-08)
 * [Aula 09 - modelo de chamada assíncrono - Cap 2](#aula-09)
-* [Aula 10 - Networking - Cap 3](#aula-10)
-
+* [Aula 10 - Networking: Server - Cap 3](#aula-10)
+* [Aula 11 - Networking: Client - Cap 3](#aula-11)
+* [Aula 12 - CommonJS, NPM e package.json - Cap 3](#aula-12)
 ---
 
 ## <a name="aula-01">Aula 01 - Apresentação</a>
@@ -190,7 +191,7 @@ Node.js 8 the right way (2nd Edition):
 
 [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
 
-## <a name="aula-10">Aula 10 - Networking</a>
+## <a name="aula-10">Aula 10 - Networking: Server</a>
 _1-10-2018_  
 
 * Serviços de Rede: 1) **ligam** _endpoints_ e 2) **transmitem** dados entre os endpoints.
@@ -219,7 +220,7 @@ _1-10-2018_
 Node.js 8 the right way (2nd Edition): 
 * Capítulo 3 - Listening for Socket Connections
 
-## <a name="aula-11">Aula 11 - Networking</a>
+## <a name="aula-11">Aula 11 - Networking: Client</a>
 _2-10-2018_  
 
 * Resolução do TPC05: suporte para observar alterações de mais que um ficheiro.
@@ -245,6 +246,36 @@ Implementação do `tcp-client`:
 * `EventEmitter` método `emit(eventName[, ...args])`
 * `Socket` `----|>` `Stream` `----|>` `EventEmitter`
 
-## <a name="aula-12">Aula 12 - Networking</a>
+***
+
+Node.js 8 the right way (2nd Edition): 
+* Capítulo 3 - Extending Core Classes in Custom Modules
+
+
+## <a name="aula-12">Aula 12 - CommonJS, NPM e package.json</a>
 _2-10-2018_  
 
+* Simulação do erro `app10-tcp-Json-Flaw-server`
+
+***
+
+* Definição de módulos em Node.js segundo o formato **CommonJS**
+  * Objecto exportado: `module.exports`
+  * Utilização do módulo: `require('./module-name');`,
+  
+***
+
+* `package.json`
+* `npm init`
+* `npm install` -- download das bibliotecas especificadas em `package.json`
+* `npm install <pkg> --save` -- download módulo `<pkg>` e actualiza `package.json`
+* Repositório local `node_modules` -- incluir no `.gitignore`
+* Runtime vs Dev _dependencies_
+* E.g. `npm install --save-dev --save-exact mocha@3.4.2`
+* `npm install --production` -- **não** instala as dev dependencies.
+* _Semantic Version_
+
+***
+
+Node.js 8 the right way (2nd Edition): 
+* Capítulo 3 - Installing with npm; Semantic Versioning;
