@@ -279,3 +279,17 @@ _2-10-2018_
 
 Node.js 8 the right way (2nd Edition): 
 * Capítulo 3 - Installing with npm; Semantic Versioning;
+
+## <a name="aula-12">Aula 13 - Testes Unitários</a>
+_8-10-2018_  
+
+* Estrutura de um teste unitário
+* Desenho de um teste unitário que replique o erro do `app10-tcp-Json-Flaw-server`
+* Testes Unitários com [Mocha](https://mochajs.org/#interfaces)
+* _Behavior-driven development_ (BDD) 
+* _Behavior-Driven Development with Mocha and Chai_
+
+***
+
+Node.js 8 the right way (2nd Edition): 
+* Capítulo 3 - Developing Unit Tests with Mocha
