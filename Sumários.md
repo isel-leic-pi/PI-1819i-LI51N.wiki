@@ -11,6 +11,8 @@
 * [Aula 10 - Networking: Server - Cap 3](#aula-10)
 * [Aula 11 - Networking: Client - Cap 3](#aula-11)
 * [Aula 12 - CommonJS, NPM e package.json - Cap 3](#aula-12)
+* [Aula 13 - Testes Unitários - Cap 3](#aula-13)
+
 ---
 
 ## <a name="aula-01">Aula 01 - Apresentação</a>
@@ -280,7 +282,7 @@ _2-10-2018_
 Node.js 8 the right way (2nd Edition): 
 * Capítulo 3 - Installing with npm; Semantic Versioning;
 
-## <a name="aula-12">Aula 13 - Testes Unitários</a>
+## <a name="aula-13">Aula 13 - Testes Unitários</a>
 _8-10-2018_  
 
 * Estrutura de um teste unitário
