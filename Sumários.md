@@ -290,6 +290,8 @@ _8-10-2018_
 * Testes Unitários com [Mocha](https://mochajs.org/#interfaces)
 * _Behavior-driven development_ (BDD) 
 * _Behavior-Driven Development with Mocha and Chai_
+* _Chai’s expect style_
+* `assert(expected, actual)` vs `expect(actual).to.have.a....`
 
 ***
 
