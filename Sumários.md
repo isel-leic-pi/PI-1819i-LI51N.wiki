@@ -12,6 +12,8 @@
 * [Aula 11 - Networking: Client - Cap 3](#aula-11)
 * [Aula 12 - CommonJS, NPM e package.json - Cap 3](#aula-12)
 * [Aula 13 - Testes Unitários - Cap 3](#aula-13)
+* [Aula 14 - Laboratório](#aula-14)
+* [Aula 15 - Laboratório](#aula-15)
 
 ---
 
@@ -298,3 +300,16 @@ _8-10-2018_
 Node.js 8 the right way (2nd Edition): 
 * Capítulo 3 - Developing Unit Tests with Mocha
 * Capítulo 5 - Behavior-Driven Development with Mocha and Chai
+
+## <a name="aula-14">Aula 14 - Laboratório</a>
+_9-10-2018_
+
+Esclarecimento de dúvidas dos workshops:
+* [Learn you node](https://github.com/workshopper/learnyounode)
+
+
+## <a name="aula-15">Aula 15 - Laboratório</a>
+_9-10-2018_
+
+Esclarecimento de dúvidas dos workshops:
+* [Learn you node](https://github.com/workshopper/learnyounode)
