@@ -15,6 +15,8 @@
 * [Aula 14 - Laboratório](#aula-14)
 * [Aula 15 - Laboratório](#aula-15)
 * [Aula 16 - HTTP; ElasticSearch](#aula-16)
+* [Aula 17 - Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
+* [Aula 18 - Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
 
 ---
 
@@ -316,7 +318,7 @@ Esclarecimento de dúvidas dos workshops:
 * [Learn you node](https://github.com/workshopper/learnyounode)
 
 ## <a name="aula-16">Aula 16 - HTTP; ElasticSearch</a>
-_9-10-2018_
+_15-10-2018_
 
 
 * Características do HTTP: nível aplicacional; _stateless_; pedido-resposta; o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
@@ -367,3 +369,13 @@ _9-10-2018_
 
 Node.js 8 the right way (2nd Edition): 
 * Capítul 6 -- Commanding Databases
+
+## <a name="aula-17">Aula 17 - Laboratório 3</a>
+_16-10-2018_
+
+[Enunciado do Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
+
+## <a name="aula-18">Aula 18 - Laboratório 3</a>
+_16-10-2018_
+
+[Enunciado do Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
