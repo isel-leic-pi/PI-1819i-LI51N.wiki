@@ -21,3 +21,7 @@
 
 Alterar o programa `app10-tcp-server` para aceitar da linha de comando vários nomes de ficheiros.
 A aplicação escuta alterações sobre todos os ficheiros e notifica todos os clientes.
+
+## <a name="tpc-06">TPC 06</a> ##
+
+[Enunciado do Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
