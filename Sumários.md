@@ -362,8 +362,10 @@ _15-10-2018_
    * `curl -X DELETE http://localhost:9200/books/book/pg1001` -- Apagar o documento com `_id` = `pg1001`
    * `curl -X POST` versus `PUT` para criar um documento com o conteúdo do ficheiro `The-Art-of-War.json`.
 
-`curl -X PUT --data "@task1.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task/t01`
-`curl -X POST --data "@task2.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task`
+```
+> curl -X PUT --data "@task1.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task/t01
+> curl -X POST --data "@task2.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task
+```
 
 ***
 
