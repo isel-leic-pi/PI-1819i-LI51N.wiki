@@ -15,8 +15,8 @@
 * [Aula 14 - Laboratório](#aula-14)
 * [Aula 15 - Laboratório](#aula-15)
 * [Aula 16 - HTTP; ElasticSearch](#aula-16)
-* [Aula 17 - Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
-* [Aula 18 - Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
+* [Aula 17 - Laboratório 3](#aula-17)
+* [Aula 18 - Laboratório 3](#aula-18)
 
 ---
 
@@ -348,7 +348,7 @@ _15-10-2018_
   * HTTP GET - retorna um recurso
   * HTTP PUT - actualiza um recurso identificado por um URI
   * HTTP POST - quando o URI não é conhecido
-  * HTTP REMOVE - remove um recurso
+  * HTTP DELETE - remove um recurso
 * Elastic - Recursos = Documentos JSON
 * Documentos JSON URI = `elastic host``/``indice``/``type`
    * `curl http://localhost:9200/_cat` -- informação do cluster
@@ -377,7 +377,24 @@ _16-10-2018_
 
 [Enunciado do Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
 
+* módulo `request`
+* `request.<method>(options, (err, res, body) => { ... })`
+* `options`: 
+  * `uri` -- _fully qualified uri _
+  * `body` -- `Buffer`, `String` ou `ReadStream`.
+  * `json` -- se `true` então:
+    * o valor de `body` é serializado em JSON
+    * adiciona o header `Content-type: application/json`
+    * faz parse do `body` da resposta como JSON
+* ElasticSearch `_serch?q=...` permite definir uma query na forma `propertyName:value`
+
+
 ## <a name="aula-18">Aula 18 - Laboratório 3</a>
 _16-10-2018_
 
 [Enunciado do Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
+
+## <a name="aula-19">Aula 19 - Laboratório 3</a>
+_23-10-2018_
+
+Esclarecimento de dúvidas e avaliação da implementação do [Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3).
