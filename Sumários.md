@@ -20,6 +20,7 @@
 * [Aula 19 - Laboratório 3](#aula-19)
 * [Aula 20 - _Manipulating Documents RESTfully_ (Cap 7)](#aula-20)
 * [Aula 21 - Composição de operações assíncronas](#aula-21)
+* [Aula 22 - Servidor Web; Módulo http](#aula-22)
 
 ---
 
@@ -457,3 +458,29 @@ curl -X POST
 * Implementação de uma função `parallel(tasks, callback)` -- _Run the `tasks` array of functions in parallel. If any of the functions pass an error to its callback, the main `callback` is immediately called with the value of the error. Once the `tasks` have completed, the results are passed to the final `callback` as an array._
 
 * Cap 7 -- Manipulating Documents RESTfully
+
+## <a name="aula-22">Aula 22 - Servidor Web; Módulo http</a>
+
+* Passagem de parâmetros/dados por:
+   1. _query-string_ 
+   2. corpo do pedido
+   3. _route parameters_
+
+* `const http = require('http')` -- modulo `http`
+* `http.createServer(requestListener).listen(port)`
+* `const requestListener = (req, resp) => {...}`:
+   * `req.method` -- método HTTP
+   * `req.url` -- URL do pedido HTTP
+   * `req.headers` -- cabeçalhos do pedido HTTP
+   * `const {pathname, query} = require('url').parse(url, true)`
+   * `resp.statusCode = 200`
+   * `resp.setHeader('Content-Type', 'application/json')`
+   * `resp.end(...)`
+
+* Postman -- _API Development Environment__
+* Desenvolvimento de `bundles-server` e `bundles-web-api` sobre um _mock_ do serviço de `bundle` -- `bundle-mock`.
+
+
+****
+* _Destructuring Assignment_
+* [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
