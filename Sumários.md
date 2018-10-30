@@ -481,23 +481,35 @@ curl -X POST
 * Desenvolvimento de `bundles-server` e `bundles-web-api` sobre um _mock_ do serviço de `bundle` -- `bundle-mock`: 
    * `bundles-server` -- servidor Web e router
    * `bundles-web-api` -- Definição das rotas e seu registo no servidor Web
-* Layout de `bundles-web-api`:
+* <a name="layout-web-api">Layout de `bundles-web-api`</a>:
 
-```
+```js
 module.exports = (app) => {
     app.use(postBundle)
     app.use(getBundle)
+    ...
     app.use(resourceNotFound)
+
+    function postBundle(req, res) {
+        if(req.method == 'POST' && pathname == '/api/bundle') {
+            ...
+            return true
+        }
+        return false
+    }
+    function getBundle(req, res) { ... }
+    ...
 }
 ```
 
 * Layout de `bundles-server`:
 
-```
+```js
 const app = new WebServer()
 require('./bundle-web-api')(app)
-const server = http.createServer(app.router)
-server.listen(3000)
+http
+    .createServer(app.router)
+    .listen(3000)
 
 function WebServer() {
     const routes = []
