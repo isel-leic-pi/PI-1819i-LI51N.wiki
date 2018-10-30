@@ -524,16 +524,16 @@ function WebServer() {
 
 Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf).
 
-1. Implementar o ponto 1 "Desenhar e documentar as rotas da API da aplicação FOCA ...", definido no enunciado.
+1. Implementar o ponto 1 "_Desenhar e documentar as rotas da API da aplicação FOCA ..._", definido no enunciado.
 2. Apresentar a solução resultante do ponto 1. ao docente, antes de iniciar qualquer implementação.
 3. Criar uma coleção no Postman com o nome Foca
- 1. Adicionar a essa coleção um pedido para cada uma das rotas definidas em 1 (neste momento não será possível realizar estes pedidos, mas ficam já definidos e guardados na colecção Foca).
- 2. **NOTA**: outros pedidos para o `football-data` ou base de dados devem ser guardados noutra colecção para o efeito, `football-data` ou `foca-db`.
+   1. Adicionar a essa coleção um pedido para cada uma das rotas definidas em 1 (neste momento não será possível realizar estes pedidos, mas ficam já definidos e guardados na colecção Foca).
+   2. **NOTA**: outros pedidos para o `football-data` ou base de dados devem ser guardados noutra colecção para o efeito, `football-data` ou `foca-db`.
 3. Implementar no `foca-server.js` o atendimento de 3 pedidos da colecção Foca do Postman (usando dados locais)
-  1. Para os 3 pedidos adicionar os respectivos testes unitários no Postman.
-  2. Estruturar e dividir o código de `foca-server.js` entre: `foca-server.js` e `web-api/foca-web-api.js`. Pode seguir a abordagem da [aula 22](#layout-web-api)
-  3. Verificar que os testes unitários dos 3 pedidos continuam a passar no Postman.
-  4. Estruturar e dividir o código de `web-api/foca-web-api.js` entre:  `web-api/foca-web-api.js` e `services/foca-service-mock.js`
+   1. Para os 3 pedidos adicionar os respectivos testes unitários no Postman.
+   2. Estruturar e dividir o código de `foca-server.js` entre: `foca-server.js` e `web-api/foca-web-api.js`. Pode seguir a abordagem da [aula 22](#layout-web-api)
+   3. Verificar que os testes unitários dos 3 pedidos continuam a passar no Postman.
+   4. Estruturar e dividir o código de `web-api/foca-web-api.js` entre:  `web-api/foca-web-api.js` e `services/foca-service-mock.js`
 4. Criar a estrutura final do projeto com os seguintes ficheiros:
  * `package.json`
  * `foca-server.js`
