@@ -477,7 +477,7 @@ curl -X POST
    * `resp.setHeader('Content-Type', 'application/json')`
    * `resp.end(...)`
 
-* Postman -- _API Development Environment__
+* Postman -- _API Development Environment_
 * Desenvolvimento de `bundles-server` e `bundles-web-api` sobre um _mock_ do serviço de `bundle` -- `bundle-mock`: 
    * `bundles-server` -- servidor Web e router
    * `bundles-web-api` -- Definição das rotas e seu registo no servidor Web
@@ -494,9 +494,9 @@ module.exports = (app) => {
 * Layout de `bundles-server`:
 
 ```
-const webServer = new WebServer()
-require('./bundle-web-api')(webServer)
-const server = http.createServer(webServer.router)
+const app = new WebServer()
+require('./bundle-web-api')(app)
+const server = http.createServer(app.router)
 server.listen(3000)
 
 function WebServer() {
