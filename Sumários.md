@@ -478,8 +478,33 @@ curl -X POST
    * `resp.end(...)`
 
 * Postman -- _API Development Environment__
-* Desenvolvimento de `bundles-server` e `bundles-web-api` sobre um _mock_ do serviço de `bundle` -- `bundle-mock`.
+* Desenvolvimento de `bundles-server` e `bundles-web-api` sobre um _mock_ do serviço de `bundle` -- `bundle-mock`: 
+   * `bundles-server` -- servidor Web e router
+   * `bundles-web-api` -- Definição das rotas e seu registo no servidor Web
+* Layout de `bundles-web-api`:
 
+```
+module.exports = (app) => {
+    app.use(postBundle)
+    app.use(getBundle)
+    app.use(resourceNotFound)
+}
+```
+
+* Layout de `bundles-server`:
+
+```
+const webServer = new WebServer()
+require('./bundle-web-api')(webServer)
+const server = http.createServer(webServer.router)
+server.listen(3000)
+
+function WebServer() {
+    const routes = []
+    this.use = (route) => routes.push(route)
+    this.router = (req, res) => routes.find(route => route(req, resp))
+}
+```
 
 ****
 * _Destructuring Assignment_
