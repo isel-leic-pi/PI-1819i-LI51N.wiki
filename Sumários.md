@@ -520,6 +520,10 @@ function WebServer() {
 }
 ```
 
+****
+* _Destructuring Assignment_
+* [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
+
 ## <a name="aula-23">Aula 23 - Laboratório parte 1 do trabalho</a>
 
 Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf).
@@ -548,7 +552,3 @@ Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf)
 ## <a name="aula-24">Aula 24 - Laboratório parte 1 do trabalho</a>
 
 Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf)
-
-****
-* _Destructuring Assignment_
-* [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
