@@ -535,14 +535,14 @@ Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf)
    3. Verificar que os testes unitários dos 3 pedidos continuam a passar no Postman.
    4. Estruturar e dividir o código de `web-api/foca-web-api.js` entre:  `web-api/foca-web-api.js` e `services/foca-service-mock.js`
 4. Criar a estrutura final do projeto com os seguintes ficheiros:
- * `package.json`
- * `foca-server.js`
- * `web-api/foca-web-api.js`
- * `services/foca-service.js`
- * `data/football-data.js`
- * `data/foca-db.js`
- * `tests/foca-web-api-tests.js`
- * `tests/foca-service-tests.js`
+   * `package.json`
+   * `foca-server.js`
+   * `web-api/foca-web-api.js`
+   * `services/foca-service.js`
+   * `data/football-data.js`
+   * `data/foca-db.js`
+   * `tests/foca-web-api-tests.js`
+   * `tests/foca-service-tests.js`
 5. Prosseguir com a implementação das restantes rotas do ponto 1. em `web-api/foca-web-api.js` e respectivo serviço em `services/foca-service-mock.js`.
 
 ## <a name="aula-24">Aula 24 - Laboratório parte 1 do trabalho</a>
