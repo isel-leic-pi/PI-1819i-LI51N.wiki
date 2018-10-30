@@ -524,9 +524,9 @@ function WebServer() {
 
 Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf).
 
-1. Implementar o ponto 1 "_Desenhar e documentar as rotas da API da aplicação FOCA ..._", definido no enunciado.
+1. Implementar o ponto 1 do enunciado: "_Desenhar e documentar as rotas da API da aplicação FOCA ..._".
 2. Apresentar a solução resultante do ponto 1. ao docente, antes de iniciar qualquer implementação.
-3. Criar uma coleção no Postman com o nome Foca
+3. Implementar o ponto 2 do enunciado "_ Criar uma coleção no Postman (exº Foca) ..._":
    1. Adicionar a essa coleção um pedido para cada uma das rotas definidas em 1 (neste momento não será possível realizar estes pedidos, mas ficam já definidos e guardados na colecção Foca).
    2. **NOTA**: outros pedidos para o `football-data` ou base de dados devem ser guardados noutra colecção para o efeito, `football-data` ou `foca-db`.
 3. Implementar no `foca-server.js` o atendimento de 3 pedidos da colecção Foca do Postman (usando dados locais)
