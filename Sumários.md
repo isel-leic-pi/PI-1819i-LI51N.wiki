@@ -23,6 +23,10 @@
 * [Aula 22 - Servidor Web; Módulo http](#aula-22)
 * [Aula 23 - Laboratório parte 1 do trabalho](#aula-23)
 * [Aula 24 - Laboratório parte 1 do trabalho](#aula-24)
+* [Aula 25 - Laboratório parte 1 do trabalho](#aula-25)
+* [Aula 26 - Laboratório parte 1 do trabalho](#aula-26)
+* [Aula 27 - Laboratório parte 1 do trabalho](#aula-27)
+* [Aula 28 - Dependências](#aula-28)
 
 ---
 
@@ -401,11 +405,12 @@ _16-10-2018_
 [Enunciado do Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3)
 
 ## <a name="aula-19">Aula 19 - Laboratório 3</a>
-_23-10-2018_
+_22-10-2018_
 
 Esclarecimento de dúvidas e avaliação da implementação do [Laboratório 3](https://github.com/isel-leic-pi/PI-1819i-LI51N/wiki/Laborat%C3%B3rio-3).
 
 ## <a name="aula-20">Aula 20 - _Manipulating Documents RESTfully_ (Cap 7)</a>
+_23-10-2018_
 
 * **Abordagem ao Capítulo 7 ainda será SEM `Express` e SEM `Promise`**
 
@@ -447,6 +452,7 @@ curl -X POST
 ```
 
 ## <a name="aula-21">Aula 21 - Composição de operações assíncronas</a>
+_23-10-2018_
 
 * Desenvolver o módulo `Bundle` de suporte à RESTful API com métodos:
   * `create(name, cb)`
@@ -462,6 +468,7 @@ curl -X POST
 * Cap 7 -- Manipulating Documents RESTfully
 
 ## <a name="aula-22">Aula 22 - Servidor Web; Módulo http</a>
+_29-10-2018_
 
 * Passagem de parâmetros/dados por:
    1. _query-string_ 
@@ -525,6 +532,7 @@ function WebServer() {
 * [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
 
 ## <a name="aula-23">Aula 23 - Laboratório parte 1 do trabalho</a>
+_30-10-2018_
 
 Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf).
 
@@ -550,5 +558,27 @@ Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf)
 5. Prosseguir com a implementação das restantes rotas do ponto 1. em `web-api/foca-web-api.js` e respectivo serviço em `services/foca-service-mock.js`.
 
 ## <a name="aula-24">Aula 24 - Laboratório parte 1 do trabalho</a>
+_30-10-2018_
 
 Esclarecimento de dúvidas da [parte 1 do trabalho](trabs/PI-1819-1-Trab-P1.pdf)
+
+## <a name="aula-25">Aula 25 - Laboratório parte 1 do trabalho</a>
+_5-11-2018_
+
+Esclarecimento de dúvidas da [parte 1 do trabalho](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1)
+
+## <a name="aula-26">Aula 26 - Laboratório parte 1 do trabalho</a>
+_6-11-2018_
+
+Esclarecimento de dúvidas da [parte 1 do trabalho](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1)
+
+## <a name="aula-27">Aula 27 - Laboratório parte 1 do trabalho</a>
+_6-11-2018_
+
+Esclarecimento de dúvidas da [parte 1 do trabalho](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1)
+
+## <a name="aula-28">Aula 28 - Dependências</a>
+_6-11-2018_
+
+* Resolução do [TPC 7](TPC#tpc-07)
+* Gestão de dependências
