@@ -607,7 +607,7 @@ _19-11-2018_
     * _Routing_ -- API com suporte para cada método HTTP, e.g. `app.get(path, …)`, `app.post(path, …)`, etc
     * `resp.send()` -- inclui chamada ao `end()` no fim e assume um `content-type` HTML
     * `resp.json()` -- serializa (`JSON.stringify`) objecto em JSON e assume `contente-type` JSON.
-* `express`/`connect` -- forma um _stack_ de _ _Middlewares_
+* `express`/`connect` -- forma um _stack_ de _Middlewares_
 * _Middleware_ - Componente de SW que pode ser agregado com outros _**Middlewares**_ formando um _**stack**_ para atendimento de pedidos HTTP.
 * _Middleware_:
     * função com o descritor `(req, resp, next) => void`
@@ -618,7 +618,7 @@ _19-11-2018_
     * `app.use((req, resp, next) => {…})` -- adiciona um _Middleware_ ao _stack_
     * `http.createServer(app)` -- adiciona o _stack_ como _handler_ do servidor HTTP
 * Middleware de erro: `(err, req, resp, next) => void` e utilização de `next(err)`
-* _Route parameters_ : `app.use('/path1/:<argName>', (req, res) => { req.<argName>}`
+* _Route parameters_ : `app.use('/path1/:<argName>', (req, res) => { req.params.<argName>}`
 * Utilização do Middleware `morgan` para _logging_
 
 ***
