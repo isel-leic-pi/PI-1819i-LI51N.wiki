@@ -27,6 +27,9 @@
 * [Aula 26 - Laboratório parte 1 do trabalho](#aula-26)
 * [Aula 27 - Laboratório parte 1 do trabalho](#aula-27)
 * [Aula 28 - Dependências](#aula-28)
+* [Aula 29 - Laboratório parte 1 do trabalho](#aula-29)
+* [Aula 30 - Laboratório parte 1 do trabalho](#aula-30)
+* [Aula 31 - Express (Cap 7)](#aula-31)
 
 ---
 
@@ -201,7 +204,7 @@ _25-09-2018_
 
 ***
 
-Node.js 8 the right way (2nd Edition): 
+Node.js 8 the right way: 
 * Capítulo 1 - How Node.js Applications Work
 * Capítulo 2 - Programming for the Node.js Event Loop
 * Capítulo 2 - Reading and Writing Files Asynchronously
@@ -578,7 +581,55 @@ _6-11-2018_
 Esclarecimento de dúvidas da [parte 1 do trabalho](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1)
 
 ## <a name="aula-28">Aula 28 - Dependências</a>
-_6-11-2018_
+_12-11-2018_
 
 * Resolução do [TPC 7](TPC#tpc-07)
 * Gestão de dependências
+* `Router` API 
+
+## <a name="aula-29">Aula 29 - Laboratório parte 1 do trabalho</a>
+_13-11-2018_
+
+Esclarecimento de dúvidas da [parte 1 do trabalho](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1)
+
+## <a name="aula-29">Aula 29 - Laboratório parte 1 do trabalho</a>
+_13-11-2018_
+
+## <a name="aula-30">Aula 30 - Laboratório parte 1 do trabalho</a>
+_13-11-2018_
+
+
+## <a name="aula-31">Aula 31 - Express</a>
+_19-11-2018_
+
+* `express`: extensão do `connect`
+* `express`: `connnect` + funcionalidades:
+    * _Routing_ -- API com suporte para cada método HTTP, e.g. `app.get(path, …)`, `app.post(path, …)`, etc
+    * `resp.send()` -- inclui chamada ao `end()` no fim e assume um `content-type` HTML
+    * `resp.json()` -- serializa (`JSON.stringify`) objecto em JSON e assume `contente-type` JSON.
+* `express`/`connect` -- forma um _stack_ de _ _Middlewares_
+* _Middleware_ - Componente de SW que pode ser agregado com outros _**Middlewares**_ formando um _**stack**_ para atendimento de pedidos HTTP.
+* _Middleware_:
+    * função com o descritor `(req, resp, next) => void`
+    * **1)** passa ao próximo _mw_ ou **2)** termina a execução do _stack_
+* API do `express`:
+    * `const express = require('./express.js')` -- retorna uma função
+    * `const app = express()` -- instancia de um _Stack_
+    * `app.use((req, resp, next) => {…})` -- adiciona um _Middleware_ ao _stack_
+    * `http.createServer(app)` -- adiciona o _stack_ como _handler_ do servidor HTTP
+* Middleware de erro: `(err, req, resp, next) => void` e utilização de `next(err)`
+* _Route parameters_ : `app.use('/path1/:<argName>', (req, res) => { req.<argName>}`
+* Utilização do Middleware `morgan` para _logging_
+
+***
+
+Node.js 8 the right way: 
+* Capítulo 7 - Advantages of Express
+* Capítulo 7 - Serving APIs with Express
+* Capítulo 7 - Simplifying Code Flows with Promises
+
+## <a name="aula-32">Aula 32 - Promises</a>
+_20-11-2018_
+
+* Exemplo `delay(timeout, success)`
+
