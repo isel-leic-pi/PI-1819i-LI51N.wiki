@@ -611,9 +611,9 @@ _19-11-2018_
 * _Middleware_ - Componente de SW que pode ser agregado com outros _**Middlewares**_ formando um _**stack**_ para atendimento de pedidos HTTP.
 * _Middleware_:
     * função com o descritor `(req, resp, next) => void`
-    * **1)** passa ao próximo _mw_ ou **2)** termina a execução do _stack_
+    * **1)** passa ao próximo _mw_ (i.e. `next()`) ou **2)** termina a execução do _stack_
 * API do `express`:
-    * `const express = require('./express.js')` -- retorna uma função
+    * `const express = require('express')` -- uma função
     * `const app = express()` -- instancia de um _Stack_
     * `app.use((req, resp, next) => {…})` -- adiciona um _Middleware_ ao _stack_
     * `http.createServer(app)` -- adiciona o _stack_ como _handler_ do servidor HTTP
