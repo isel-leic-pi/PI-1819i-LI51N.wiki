@@ -626,10 +626,31 @@ _19-11-2018_
 Node.js 8 the right way: 
 * Capítulo 7 - Advantages of Express
 * Capítulo 7 - Serving APIs with Express
-* Capítulo 7 - Simplifying Code Flows with Promises
 
 ## <a name="aula-32">Aula 32 - Promises</a>
 _20-11-2018_
 
+* Execução de uma função termina com: conclusão (_sucesso_) `||` excepção (_falha_);
+* Modelos assíncronos: 
+  * _callback_ `(err, data) => {...}` -- os argumentos `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  * `EventEmitters` usam dois eventos distintos `error` e `data`.
+  * `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+* Uma `Promise` é concluída com sucesso (`resolved`) ou erro (`rejected`)
+* Uma `Promise` pode adicionar um callback a cada caso através de `.then()` ou `.catch()`
+* Uma `Promise` pode estar num dos 3 estados: `pending`, `resolved`, ou  `rejected`
 * Exemplo `delay(timeout, success)`
+* `Promise.all()` substituição do `parallel()`
+* `then()` como um `map()` ou `flatMap()`
 
+***
+
+Node.js 8 the right way: 
+* Capítulo 7 - Simplifying Code Flows with Promises
+
+## <a name="aula-33">Aula 33 - Promises</a>
+_20-11-2018_
+
+* Transformar a API do serviço `bundle` de _callback_ para `Promise`
+* `async` `await`
+
+* Capítulo 7 - Emulating Synchronous Style with async and await
