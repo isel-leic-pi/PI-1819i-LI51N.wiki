@@ -632,9 +632,10 @@ _20-11-2018_
 
 * Execução de uma função termina com: conclusão (_sucesso_) `^` excepção (_falha_);
 * Modelos assíncronos: 
-  * _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
-  * `EventEmitters` usam dois eventos distintos `.on('error')` e `.on('data')`.
-  * `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  2. `EventEmitters` usam dois eventos distintos `.on('error')` e `.on('data')`.
+  3. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  4. `async` / `await` -- semelhante ao idioma síncrono.
 * Uma `Promise` pode: 
   * ser concluída com sucesso (`resolved`) ou falha (`rejected`)
   * adicionar um callback a cada caso através de `.then()` ou `.catch()`
@@ -654,7 +655,7 @@ _20-11-2018_
 * Transformar a API do serviço `bundle` de _callback_ para `Promise`
 * Reformulação de `bundle-web-api` para utilização de `Promise`
 * **Problema** de não tratamento do caso de falaha -- ausência do `.catch(...)`
-* `async` `await` -- chamada assíncrona escrita num idioma semelhante ao síncrono.
+* `async` / `await` -- chamada assíncrona escrita num idioma semelhante ao síncrono.
 * **Problema** derivado da ausência do `try/catch`
 
 ***
