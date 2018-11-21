@@ -30,6 +30,8 @@
 * [Aula 29 - Laboratório parte 1 do trabalho](#aula-29)
 * [Aula 30 - Laboratório parte 1 do trabalho](#aula-30)
 * [Aula 31 - Express (Cap 7)](#aula-31)
+* [Aula 32 - Promise](#aula32)
+* [Aula 33 - `async` / `await`](#aula33)
 
 ---
 
@@ -649,12 +651,12 @@ _20-11-2018_
 Node.js 8 the right way: 
 * Capítulo 7 - Simplifying Code Flows with Promises
 
-## <a name="aula-33">Aula 33 - Promises</a>
+## <a name="aula-33">Aula 33 - `async` / `await`</a>
 _20-11-2018_
 
 * Transformar a API do serviço `bundle` de _callback_ para `Promise`
 * Reformulação de `bundle-web-api` para utilização de `Promise`
-* **Problema** de não tratamento do caso de falaha -- ausência do `.catch(...)`
+* **Problema** de não tratamento do caso de falha -- ausência do `.catch(...)`
 * `async` / `await` -- chamada assíncrona escrita num idioma semelhante ao síncrono.
 * **Problema** derivado da ausência do `try/catch`
 
