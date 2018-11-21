@@ -30,8 +30,8 @@
 * [Aula 29 - Laboratório parte 1 do trabalho](#aula-29)
 * [Aula 30 - Laboratório parte 1 do trabalho](#aula-30)
 * [Aula 31 - Express (Cap 7)](#aula-31)
-* [Aula 32 - Promise (Cap 7)](#aula32)
-* [Aula 33 - `async` / `await` (Cap 7)](#aula33)
+* [Aula 32 - Promise (Cap 7)](#aula-32)
+* [Aula 33 - `async` / `await` (Cap 7)](#aula-33)
 
 ---
 
