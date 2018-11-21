@@ -11,10 +11,10 @@
 * [Aula 10 - Networking: Server - Cap 3](#aula-10)
 * [Aula 11 - Networking: Client - Cap 3](#aula-11)
 * [Aula 12 - CommonJS, NPM e package.json - Cap 3](#aula-12)
-* [Aula 13 - Testes Unitários - Cap 3](#aula-13)
+* [Aula 13 - Testes Unitários - Cap 5](#aula-13)
 * [Aula 14 - Laboratório](#aula-14)
 * [Aula 15 - Laboratório](#aula-15)
-* [Aula 16 - HTTP; ElasticSearch](#aula-16)
+* [Aula 16 - HTTP; ElasticSearch -- Cap 6](#aula-16)
 * [Aula 17 - Laboratório 3](#aula-17)
 * [Aula 18 - Laboratório 3](#aula-18)
 * [Aula 19 - Laboratório 3](#aula-19)
@@ -30,8 +30,8 @@
 * [Aula 29 - Laboratório parte 1 do trabalho](#aula-29)
 * [Aula 30 - Laboratório parte 1 do trabalho](#aula-30)
 * [Aula 31 - Express (Cap 7)](#aula-31)
-* [Aula 32 - Promise](#aula32)
-* [Aula 33 - `async` / `await`](#aula33)
+* [Aula 32 - Promise (Cap 7)](#aula32)
+* [Aula 33 - `async` / `await` (Cap 7)](#aula33)
 
 ---
 
