@@ -34,3 +34,6 @@ A aplicação escuta alterações sobre todos os ficheiros e notifica todos os c
 
 3. Alterar a implementação do método [addBook()](https://github.com/isel-leic-pi/PI-1819i-LI51N/blob/master/aula21-b4-addBook-to-Bundle/lib/bundle.js#L46) para que os dois pedidos GET de `books` e `bundles` sejam executados em paralelo através da utilização da função `parallel` do ponto 1.
 
+## <a name="tpc-08">TPC 08</a> ##
+
+Implementar o `bundle-mock` baseado em `Promise` e validar nos respectivos teste unitarios.
