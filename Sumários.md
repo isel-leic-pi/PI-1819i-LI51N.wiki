@@ -32,6 +32,8 @@
 * [Aula 31 - Express (Cap 7)](#aula-31)
 * [Aula 32 - Promise (Cap 7)](#aula-32)
 * [Aula 33 - `async` / `await` (Cap 7)](#aula-33)
+* [Aula 34 - HTML, CSS, Bootstrap (prólogo do Cap 8)](#aula-34)
+* [Aula 35 - Middleware para servir recursos estáticos (prólogo do Cap 8)](#aula-35)
 
 ---
 
@@ -664,3 +666,43 @@ _20-11-2018_
 
 Node.js 8 the right way: 
 * Capítulo 7 - Emulating Synchronous Style with async and await
+
+## <a name="aula-34">Aula 34 - HTML, CSS, Bootstrap</a>
+
+* HTML: estrutura e significado do conteúdo
+* Elementos, Tags e Atributos
+* Nós de texto
+* Estrutura obrigatória de um Documento HTML:
+   * `<!DOCTYPE html>`
+   * `<html>`, `<body>`
+   * `<head>`
+   * `<meta charset="utf-8">`
+* _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+* Elementos para organização semântica: `<caption>`, `<thead>`, `<nav>`, etc
+
+***
+
+* CSS: linguagem de apresentação para definir a aparência do conteúdo
+* CSS: _Selector_, _Properties_ e _Values_
+* Sintaxe: `selector{propriedade:valor; ...}`
+* _inline_, _internal_ e _external_ styles.
+* Default styles. CSS resets e.g. Eric Meyers reset
+* Elementos sem semântica: `<div>` e `<span>`
+* Elementos _block_ e _inline_
+* **Box Model**
+* _Margin_, _Border_ e _Padding_
+
+***
+
+* **GetBootstrap**
+* `<link href="bootstrap.min.css" rel="stylesheet">`
+* Estilos adequados para dispositivos móveis
+* _Responsive_, _mobile first_ e sistema de grelha fluído;
+* **Contentores**
+* `.container (fixed-width)` ou `.container-fluid`
+* Exemplos: barras de navegação e formulários.
+
+
+## <a name="aula-35">Aula 35 - Middleware para servir recursos estáticos</a>
+
+Implementação de um Middleware para o `express` que serve os recursos estáticos tais como: HTML, CSS, fav.ico, etc.
