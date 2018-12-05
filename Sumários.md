@@ -761,7 +761,7 @@ Node.js 8 the right way:
 
 * Recursos estáticos constituintes do _front-end_ na pasta `public`: 
 
-![alt text](front-end-public.jpg "front-end files")
+<img src="https://raw.githubusercontent.com/wiki/isel-leic-pi/PI-1819i-LI51N/front-end-public.jpg" width="200"/>
 
 * Dependências especificadas em `bookSearch.html`:
 
@@ -773,29 +773,4 @@ Node.js 8 the right way:
 <body>
         <iframe src="bookSearchResults.hbs" id="frameSearchResults" style="width:0; height:0; border:0; border:none"></iframe>
 ```
-
-
-## <a name="aula-38">Aula 38 - Webpack -- front-end builder</a>
-
-* Webpack -- _bundle your assets_
-* _Combines **assets** into a single javascript file - **bundle**_ 
-* Vantagens: 
-  * Reutilização de módulos node.js entre cliente (font-end) e servidor(bac-kend)
-  * _Transpiling_ para versões anteriores JS
-  * Reduzir o número de pedidos HTTP
-* Modelo de plug-ins. Exemplo: `webpack-dev-server`
-* `"scripts": { "start": "webpack-dev-server", etc`
-* `webpack.config.js`: `module.exports = { entry: './src/index.js' };`
-* `webpack.config.js` `--->` `entry`  `--->` _root file_
-* _default directory listing_
-
-***
-
-* `webpack.config.js`: `output`, `devServer`, `plugins`
-* `html-webpack-plugin` -- `plugins: [new HtmlWebpackPlugin()]`
-* `./src/index.js` = `document.body.innerHTML = '<h1>B4 - Book Bundler</h1>'`
-* _Multi Page_: `b4index.html`, `bookSearch.html` e `bookBundle.html`
-* **loader** -- utilização de `require` no _front-end_
-* Exemplo: `style-loader` e `css-loader`
-
 
