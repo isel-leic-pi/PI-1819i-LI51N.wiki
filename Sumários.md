@@ -705,4 +705,97 @@ Node.js 8 the right way:
 
 ## <a name="aula-35">Aula 35 - Middleware para servir recursos estáticos</a>
 
-Implementação de um Middleware para o `express` que serve os recursos estáticos tais como: HTML, CSS, fav.ico, etc.
+* Implementação de um Middleware para o `express` que serve os recursos estáticos tais como: HTML, CSS, fav.ico, etc.
+* ALERTA da importancia do `Content-Type`.
+* Exemplo do IE que não processa a CSS quando não é indicado o `Content-Type=text/css`
+* Utilização do _Middleware_ `express.static()`
+* Atençao ao código `304` e de como o `express.static()` mantém uma cache dos recursos.
+
+## <a name="aula-36">Aula 36 - front-end Javascript</a>
+
+* Ligação do `bookSearch.html` ao JavaScript front-end `bookSearch.js`:
+  1. Faz um pedido de pesquisa à rota `/api/books/search` -- **AJAX**
+  2. Actualiza a UI via **DOM**
+* _front-end_ -- conjunto de recursos HTML, CSS e JavaScript, processados pelo browser que produzem a UI.
+* Distinção entre rotas: 
+  * RESTFul -- respostas com _payload_ em JSON e.g. `/api/bundle`
+  * Servem recursos estáticos e.g. `/public`
+* `AJAX` -- _Asynchronous JavaScript And XML_
+* `XMLHttpRequest` -- suporte do browser para AJAX. 
+* `fetch()` alternativa com API baseada em `Promise`
+* `fetch()` utilização em `bookSearch.js` para pedido à rota `/api/books/search`
+
+* DOM -- Define a estrutura lógica, forma de acesso e manipulação de documentos.
+* Obter elementos. `document`: `document::getElementById()` e `document::querySelector()`
+* `document.body`
+* Propriedade DOM de manipulação de elementos: 
+  * `innerHtml` -- `String` com conteudo HTML dos elementos descendentes
+
+## <a name="aula-37">Aula 37 - front-end Templates</a>
+
+`Event` – _EventHandler_ and _EventListener_
+
+    interface EventTarget:Node{ 
+         void  addEventListener( String type, EventListener listener, bool Capture/Buble);
+    }
+
+* `node.["on" + type] = callback`;
+* 1º fase de captura: percorre a árvore desde a raiz até ao nó destinatário
+* 2ª fase bubble: o inverso.
+* `Event.preventDefault()` - cancela a captura;
+* `Event.stopPropagation()` - cancela a propagação bubble;
+
+***
+
+* _View_ -- templates das representações HTML
+* **handlebars** _semantic templates_
+   1. `const handlebars = require('handlebars')`
+   2. `const template = handlebars.compile(source)`
+   3. `const html = template(data)`
+* `data` -- **objecto contexto** -- referência na _view_ através de `{{.}}`
+* Instruções de controlo de fluxo na _view handlebars_ : 
+   * `{{#each property-array}} … {{/each}}`
+   * `{{#if }} ...{{else }}`
+
+***
+
+* Recursos estáticos constituintes do _front-end_ na pasta `public`: 
+
+![alt text](front-end-public.jpg "front-end files")
+
+* Dependências especificadas em `bookSearch.html`:
+
+```html
+    <link rel="stylesheet" href="bootstrap.css"> 
+    <script src="handlebars.js"></script> <!-- Adds a global object Handlebars -->
+    <script src="bookSearch.js"></script>        
+</head>
+<body>
+        <iframe src="bookSearchResults.hbs" id="frameSearchResults" style="width:0; height:0; border:0; border:none"></iframe>
+```
+
+
+## <a name="aula-38">Aula 38 - Webpack -- front-end builder</a>
+
+* Webpack -- _bundle your assets_
+* _Combines **assets** into a single javascript file - **bundle**_ 
+* Vantagens: 
+  * Reutilização de módulos node.js entre cliente (font-end) e servidor(bac-kend)
+  * _Transpiling_ para versões anteriores JS
+  * Reduzir o número de pedidos HTTP
+* Modelo de plug-ins. Exemplo: `webpack-dev-server`
+* `"scripts": { "start": "webpack-dev-server", etc`
+* `webpack.config.js`: `module.exports = { entry: './src/index.js' };`
+* `webpack.config.js` `--->` `entry`  `--->` _root file_
+* _default directory listing_
+
+***
+
+* `webpack.config.js`: `output`, `devServer`, `plugins`
+* `html-webpack-plugin` -- `plugins: [new HtmlWebpackPlugin()]`
+* `./src/index.js` = `document.body.innerHTML = '<h1>B4 - Book Bundler</h1>'`
+* _Multi Page_: `b4index.html`, `bookSearch.html` e `bookBundle.html`
+* **loader** -- utilização de `require` no _front-end_
+* Exemplo: `style-loader` e `css-loader`
+
+
