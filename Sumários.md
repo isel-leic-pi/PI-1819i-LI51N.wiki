@@ -34,6 +34,8 @@
 * [Aula 33 - `async` / `await` (Cap 7)](#aula-33)
 * [Aula 34 - HTML, CSS, Bootstrap (prólogo do Cap 8)](#aula-34)
 * [Aula 35 - Middleware para servir recursos estáticos (prólogo do Cap 8)](#aula-35)
+* [Aula 36 - front-end Javascript (Cap 8 -- `fetch()`)](#aula-36)
+* [Aula 37 - Aula 37 - front-end Templates (Cap 8 -- `Handlebars`)](#aula-37)
 
 ---
 
@@ -773,4 +775,24 @@ Node.js 8 the right way:
 <body>
         <iframe src="bookSearchResults.hbs" id="frameSearchResults" style="width:0; height:0; border:0; border:none"></iframe>
 ```
+
+
+## <a name="aula-38">Aula 38 - Webpack -- front-end builder</a>
+
+* Webpack -- _bundle your assets_
+* _Combines **assets** into a single javascript file - **bundle.js**_ 
+* Vantagens: 
+  * Reutilização de módulos node.js entre cliente (font-end) e servidor(bac-kend)
+  * _Transpiling_ para versões anteriores JS
+  * Reduzir o número de pedidos HTTP
+* `webpack.config.js`: `module.exports = { entry: './src/index.js' };`
+* `webpack.config.js` `--->` `entry`  `--->` _root file_
+* `webpack.config.js`: `output`, `loaders`, `plugins`
+   * **loader** -- utilização de `require` no _front-end_
+      * Exemplo: `style-loader` e `css-loader`
+   * Modelo de **plug-ins**. Exemplo: `html-webpack-plugin`
+      * `html-webpack-plugin` -- `plugins: [new HtmlWebpackPlugin()]`
+
+* `webpack-dev-server`
+* _default directory listing_
 
