@@ -36,6 +36,7 @@
 * [Aula 35 - Middleware para servir recursos estáticos (prólogo do Cap 8)](#aula-35)
 * [Aula 36 - front-end Javascript (Cap 8 -- `fetch()`)](#aula-36)
 * [Aula 37 - Aula 37 - front-end Templates (Cap 8 -- `Handlebars`)](#aula-37)
+* [Aula 38 - Webpack -- front-end builder](#aula-38)
 
 ---
 
@@ -782,17 +783,32 @@ Node.js 8 the right way:
 * Webpack -- _bundle your assets_
 * _Combines **assets** into a single javascript file - **bundle.js**_ 
 * Vantagens: 
-  * Reutilização de módulos node.js entre cliente (font-end) e servidor(bac-kend)
+  * Reutilização de módulos node.js entre cliente (font-end) e servidor(back-end)
   * _Transpiling_ para versões anteriores JS
   * Reduzir o número de pedidos HTTP
 * `webpack.config.js`: `module.exports = { entry: './src/index.js' };`
 * `webpack.config.js` `--->` `entry`  `--->` _root file_
 * `webpack.config.js`: `output`, `loaders`, `plugins`
-   * **loader** -- utilização de `require` no _front-end_
+   * **loader** -- resolve o `require` no _front-end_
       * Exemplo: `style-loader` e `css-loader`
    * Modelo de **plug-ins**. Exemplo: `html-webpack-plugin`
       * `html-webpack-plugin` -- `plugins: [new HtmlWebpackPlugin()]`
+* `html-loader` -- resolução de fontes imagens. 
+* `devtool: 'source-map'`
 
-* `webpack-dev-server`
-* _default directory listing_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
