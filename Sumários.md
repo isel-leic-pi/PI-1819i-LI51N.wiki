@@ -36,7 +36,8 @@
 * [Aula 35 - Middleware para servir recursos estáticos (prólogo do Cap 8)](#aula-35)
 * [Aula 36 - front-end Javascript (Cap 8 -- `fetch()`)](#aula-36)
 * [Aula 37 - Aula 37 - front-end Templates (Cap 8 -- `Handlebars`)](#aula-37)
-* [Aula 38 - Webpack -- front-end builder](#aula-38)
+* [Aula 38 - Webpack -- front-end builder (Cap 8)](#aula-38)
+* [Aula 39 - SPA hash-based routing (Cap 8)](#aula-39)
 
 ---
 
@@ -796,19 +797,22 @@ Node.js 8 the right way:
 * `html-loader` -- resolução de fontes imagens. 
 * `devtool: 'source-map'`
 
+## <a name="aula-39">Aula 39 - SPA hash-based routing</a>
 
+* Organização das pastas do _Front-end_: `app/js`, `app/img`, `app/views`
+* Distinção entre _Single-page App_ e _Multi-page Application_
+* Transformação de aplicação `b4` numa SPA:
+  1. Utilização do comportamento default de `new HtmlWebpackPlugin()`
+  2. Criar um _layout_ comum `main.html` com navegação e _footer_
+  3. `entry.js` `=>` `document.body.innerHTML = mainView`
+  4. Adicionar `#` como prefixo dos _paths_ de navegação
+  5. Interceptar evento `window.onhashchange` e actualizar `divMain` com a view.
 
+## <a name="aula-40">Aula 40 - Webpack middleware e nconf</a>
 
-
-
-
-
-
-
-
-
-
-
-
+* Reestruturação do `bundle_server` para dois modos de uso do webpack:
+  1. `development` `=>` `webpack-dev-middleware`
+  2. `production` `=>` `express.static('dist')`
+* `nconf`
 
 
