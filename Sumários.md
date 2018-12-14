@@ -38,6 +38,7 @@
 * [Aula 37 - Aula 37 - front-end Templates (Cap 8 -- `Handlebars`)](#aula-37)
 * [Aula 38 - Webpack -- front-end builder (Cap 8)](#aula-38)
 * [Aula 39 - SPA hash-based routing (Cap 8)](#aula-39)
+* [Aula 40 - SPA hash-based routing (Cap 8)](#aula-40)
 
 ---
 
@@ -814,5 +815,5 @@ Node.js 8 the right way:
   1. `development` `=>` `webpack-dev-middleware`
   2. `production` `=>` `express.static('dist')`
 * `nconf`
-
+* `NODE_ENV`
 
