@@ -38,7 +38,7 @@
 * [Aula 37 - Aula 37 - front-end Templates (Cap 8 -- `Handlebars`)](#aula-37)
 * [Aula 38 - Webpack -- front-end builder (Cap 8)](#aula-38)
 * [Aula 39 - SPA hash-based routing (Cap 8)](#aula-39)
-* [Aula 40 - SPA hash-based routing (Cap 8)](#aula-40)
+* [Aula 40 - Aula 40 - Webpack middleware e nconf (Cap 9)](#aula-40)
 
 ---
 
@@ -736,6 +736,12 @@ Node.js 8 the right way:
 * Propriedade DOM de manipulação de elementos: 
   * `innerHtml` -- `String` com conteudo HTML dos elementos descendentes
 
+***
+  
+Node.js 8 the right way: 
+* Capítulo 8 - Listing Objects in a View
+
+  
 ## <a name="aula-37">Aula 37 - front-end Templates</a>
 
 `Event` – _EventHandler_ and _EventListener_
@@ -749,6 +755,7 @@ Node.js 8 the right way:
 * 2ª fase bubble: o inverso.
 * `Event.preventDefault()` - cancela a captura;
 * `Event.stopPropagation()` - cancela a propagação bubble;
+
 
 ***
 
@@ -779,6 +786,12 @@ Node.js 8 the right way:
         <iframe src="bookSearchResults.hbs" id="frameSearchResults" style="width:0; height:0; border:0; border:none"></iframe>
 ```
 
+***
+  
+Node.js 8 the right way: 
+* Capítulo 8 - Templating HTML with Handlebars
+* Capítulo 8 - Listing Objects in a View
+* Capítulo 8 - Saving Data with a Form
 
 ## <a name="aula-38">Aula 38 - Webpack -- front-end builder</a>
 
@@ -798,6 +811,14 @@ Node.js 8 the right way:
 * `html-loader` -- resolução de fontes imagens. 
 * `devtool: 'source-map'`
 
+***
+
+Node.js 8 the right way: 
+* Capítulo 8 - Getting Started with webpack
+* Capítulo 8 - Generating Your First webpack Bundle
+* ~**`webpack-dev-server`**~
+
+
 ## <a name="aula-39">Aula 39 - SPA hash-based routing</a>
 
 * Organização das pastas do _Front-end_: `app/js`, `app/img`, `app/views`
@@ -809,6 +830,12 @@ Node.js 8 the right way:
   4. Adicionar `#` como prefixo dos _paths_ de navegação
   5. Interceptar evento `window.onhashchange` e actualizar `divMain` com a view.
 
+***
+
+Node.js 8 the right way: 
+* Capítulo 8 - Implementing hashChange Navigation
+
+  
 ## <a name="aula-40">Aula 40 - Webpack middleware e nconf</a>
 
 * Reestruturação do `bundle_server` para dois modos de uso do webpack:
@@ -817,3 +844,7 @@ Node.js 8 the right way:
 * `nconf`
 * `NODE_ENV`
 
+***
+
+Node.js 8 the right way: 
+* Capítulo 9 - Setting Up the Initial Project
