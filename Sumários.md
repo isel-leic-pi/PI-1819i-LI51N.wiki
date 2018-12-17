@@ -848,3 +848,25 @@ Node.js 8 the right way:
 
 Node.js 8 the right way: 
 * Capítulo 9 - Setting Up the Initial Project
+
+## <a name="aula-41">Aula 41 - Cookies; Session; Passport</a>
+
+* Introdução à manutenção de estado no cliente (_browser_) através de Cookies
+* Parametrização de cookies com: `expires`, `domain` e `path`
+* Módulo _node js_ `cookie-parser`
+* Exempos de utilização:
+   * Leitura: `req.cookies`
+   * Escrita: `resp.cookie(nome, valor)`
+* Setup Mw de manutenção de sessão: `app.use(expressSession({...}))`
+* Introspecção do objecto `req.session`
+
+***
+
+* **Autenticação** inclui:
+     * Credenciais `--->` Identidade de um utilizador
+     * _User ID_ (_token_) em pedidos HTTP seguintes – `COOKIE  ---> user`.
+
+* `passport` inclui:
+   1. `session()` - retorna um _middleware_ que: `COOKIE  ---> user`
+   2. `initialize()` - retorna um _middleware_ que adiciona a `req`: `login()`, `logout()` e `isAuthenticated()`:
+      * `req.login()` - estabelece uma sessão (em _Cookies_) (usado pelo Mw do ponto 1.)
