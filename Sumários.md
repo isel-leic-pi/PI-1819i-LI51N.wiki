@@ -916,7 +916,7 @@ DOM:
   * `app.post('/api/auth/signout')` `=>` limpa sessão com `req.logout()` **TPC**
 * `req.login(user, callback)`:
    * o `callback` recebe `error` caso falhe a criar a sessão para o user.
-   * usa o `passport.deserialize` para obter o identificador que guarda na sessão.
+   * usa o `passport.serialize` para obter o identificador que guarda na sessão.
 * serviço `lib/auth.js`:
   * `createUser(fullname, username, password)`
   * `getUser(userId)` `=>` chamado pelo `passport.deserialize`
