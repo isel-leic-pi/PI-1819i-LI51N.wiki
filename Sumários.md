@@ -911,18 +911,18 @@ DOM:
 * Rotas `auth-web-api.js`: 
   * setup do `passport`
   * `app.get('/api/auth/session')` `=>` `{'auth': req.isAuthenticated(), fullname}`
-  * `app.post('/api/auth/signup')` `=>` cria utilizador na BD e `req.login()` (inicia sessão)
-  * `app.post('/api/auth/login')` `=>` valida credenciais e `req.login()`
-  * `app.post('/api/auth/signout')` `=>` limpa sessão com `req.logout()` **TPC**
+  * `app.post('/api/auth/signup')` `=>` cria utilizador na BD e **`req.login()`** (inicia sessão)
+  * `app.post('/api/auth/login')` `=>` valida credenciais e **`req.login()`**
+  * `app.post('/api/auth/signout')` `=>` limpa sessão com **`req.logout()`** **TPC**
 * `req.login(user, callback)`:
    * o `callback` recebe `error` caso falhe a criar a sessão para o user.
-   * usa o `passport.serialize` para obter o identificador que guarda na sessão.
+   * usa o **`passport.serialize`** para obter o identificador que guarda na sessão.
 * serviço `lib/auth.js`:
   * `createUser(fullname, username, password)`
-  * `getUser(userId)` `=>` chamado pelo `passport.deserialize`
+  * `getUser(userId)` `=>` chamado pelo **`passport.deserialize`**
   * `authenticate(username, password)`
 * Rotas `bundles-web-api` protegidas por `checkAuthentication`:
-  * valida `req.isAuthenticated()` e se `false` retorna `401 Not authorized`
+  * valida **`req.isAuthenticated()`** e se `false` retorna `401 Not authorized`
 * _front-end_ `app/js/bundles` valida sessão e dá alerta caso `auth` seja `false`.
 
 
