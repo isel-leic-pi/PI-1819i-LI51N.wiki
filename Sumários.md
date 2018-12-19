@@ -877,21 +877,25 @@ Node.js 8 the right way:
 ## <a name="aula-42">Aula 42 - Autenticação e `passport`</a>
 
 * `body-parser` inclusão no `bundles_server`
-* BD: novo índice para `users` estrutura `{username, fullname, password}`
-* BD: relação `bundles::user_id` `---->` `users`
-* serviço `lib/bundle.js` API com `userId`
-* serviço `lib/bundle.js` suporte para `refresh` API ([_Near real-time search_](https://www.elastic.co/guide/en/elasticsearch/guide/current/near-real-time.html))
-* `main.html` -- com 3 zonas:`divMain`, `divAlerts` e `divNavbar`
-* `app/views/navbar.hbs` -- objecto contexto `{auth: boolean, fullname: string}`
-* `app/views/alerts.hbs` -- objecto contexto `{type: string, message: string}`
-* `app/views/bundlesCreate.hbs` -- formulário
-* `app/views/bundlesList.hbs` -- tabela de _bundles_ de um utilizador
-* `app/js/entry.js` -- `fetch` sessão, estado de autenticação e render _navbarView_
-* `app/js/bundles.js` -- `New` _handler_ `=>` 
-   1. Lê `txtBundleName`
-   2. `fetch('api/bundle', {method: 'POST', ...})`
-   3. `fetch('api/bundle')` obtém todos os bundles
-   4. `<table>.remove()` e `divMain.insertAdjacentHTML()`
+* BD: 
+   1. novo índice para `users` estrutura `{username, fullname, password}`
+   2. relação `bundles::user_id` `---->` `users`
+* serviço `lib/bundle.js`:
+   1. API com `userId`
+   2. suporte para `refresh` API ([_Near real-time search_](https://www.elastic.co/guide/en/elasticsearch/guide/current/near-real-time.html))
+* Front-end Views:
+   * `main.html` -- com 3 zonas:`divMain`, `divAlerts` e `divNavbar`
+   * `app/views/navbar.hbs` -- objecto contexto `{auth: boolean, fullname: string}`
+   * `app/views/alerts.hbs` -- objecto contexto `{type: string, message: string}`
+   * `app/views/bundlesCreate.hbs` -- formulário
+   * `app/views/bundlesList.hbs` -- tabela de _bundles_ de um utilizador
+* Front-end JS:
+   * `app/js/entry.js` -- `fetch` sessão, estado de autenticação e render _navbarView_
+   * `app/js/bundles.js` -- `New` _handler_ `=>` 
+      1. Lê `txtBundleName`
+      2. `fetch('api/bundle', {method: 'POST', ...})`
+      3. `fetch('api/bundle')` obtém todos os bundles
+      4. `<table>.remove()` e `divMain.insertAdjacentHTML()`
 
 * **ALERTA**: `...innerHTML += ...` `<versus>` `....insertAdjacentHTML()`
 
