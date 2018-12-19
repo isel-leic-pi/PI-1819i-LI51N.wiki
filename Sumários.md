@@ -39,6 +39,9 @@
 * [Aula 38 - Webpack -- front-end builder (Cap 8)](#aula-38)
 * [Aula 39 - SPA hash-based routing (Cap 8)](#aula-39)
 * [Aula 40 - Aula 40 - Webpack middleware e nconf (Cap 9)](#aula-40)
+* [Aula 41 - Cookies; Session; Passport (Cap 9)](#aula-41)
+* [Aula 42 - Autenticação e `passport` (Cap 9)](#aula-42)
+* [Aula 43 - Autenticação e `passport` (Cap 9)](#aula-43)
 
 ---
 
@@ -903,7 +906,7 @@ DOM:
 * `document.insertAdjacentHTML()`
 * `Element.remove()`
 
-## <a name="aula-42">Aula 43 -  Autenticação e `passport`</a>
+## <a name="aula-43">Aula 43 -  Autenticação e `passport`</a>
 
 * Rotas `auth-web-api.js`: 
   * setup do `passport`
