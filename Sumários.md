@@ -876,7 +876,6 @@ Node.js 8 the right way:
       
 ## <a name="aula-42">Aula 42 - Autenticação e `passport`</a>
 
-Refactor de `b4app`:
 * `body-parser` inclusão no `bundles_server`
 * BD: novo índice para `users` estrutura `{username, fullname, password}`
 * BD: relação `bundles::user_id` `---->` `users`
