@@ -919,7 +919,7 @@ DOM:
    * usa o `passport.deserialize` para obter o identificador que guarda na sessão.
 * serviço `lib/auth.js`:
   * `createUser(fullname, username, password)`
-  * `getUser(userId)` `=>` usado no `passport.deserialize`
+  * `getUser(userId)` `=>` chamado pelo `passport.deserialize`
   * `authenticate(username, password)`
 * Rotas `bundles-web-api` protegidas por `checkAuthentication`:
   * valida `req.isAuthenticated()` e se `false` retorna `401 Not authorized`
