@@ -1,3 +1,5 @@
+## Época normal e de recurso
+
 Os resultados da aprendizagem são avaliados individualmente nas seguintes componentes: teste [T] + trabalhos práticos [P].
 
 A nota final será a melhor classificação obtida através da seguinte fórmula: 
@@ -14,6 +16,14 @@ Detalhe de cada componente da avaliação:
 
 * A média ponderada de todas as componentes tem que ser superior a 9,5.
 
-* Cada uma das partes do trabalho tem que ser entregue até à data limite e tem de ter uma classificação superior a 9,5. 
+* Cada uma das partes do trabalho tem que ser entregue até à data limite e tem de ter uma classificação superior a 9,5.
 
 * Nota do testes tem que ser igual ou superior a 9,5 valores.
+
+## <a name="EE">Época especial</a>
+
+A avaliação no exame de época especial de PI tem regras semelhantes às da época normal.
+
+A componente teórica [T] consiste num teste escrito realizado na data da época especial de exames.
+
+A componetne prática [P] é realizada individualmente. Tem um [enunciado autónomo](PI-1819-1-Trab-EE) e deve ser entregue antes da realização da componente teórica, na data definida no respetivo enunciado.
